@@ -1,0 +1,24 @@
+# Visual Studio / VS Code / CMake build artifacts
+.vs/
+out/
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.ninja
+*.vcxproj*
+*.sln
+*.user
+*.log
+
+# Binaries / compiled output
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ipch
+*.lib
+
+# OS junk
+.DS_Store
+Thumbs.db

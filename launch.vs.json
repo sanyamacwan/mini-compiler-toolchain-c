@@ -1,0 +1,19 @@
+{
+    "version": "0.2.1",
+    "defaults": {},
+    "configurations": [
+        {
+            "type": "default",
+            "project": "CMakeLists.txt",
+            "projectTarget": "TracyFC.exe",
+            "name": "TracyFC.exe",
+            "args": [
+                "3",
+                "TS_README.txt" /*,
+            "a",
+            50,
+            100*/
+            ]
+        }
+    ]
+}
