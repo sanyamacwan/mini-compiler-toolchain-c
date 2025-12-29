@@ -1,4 +1,4 @@
-\# mini-compiler-toolchain (C)
+# mini-compiler-toolchain (C)
 
 
 
@@ -6,11 +6,11 @@ This repository contains an academic compiler-focused project implemented in \*\
 
 
 
-\- Reader (buffer / input handling)
+- Reader (buffer / input handling)
 
-\- Scanner (tokenization)
+- Scanner (tokenization)
 
-\- Parser (syntax analysis)
+- Parser (syntax analysis)
 
 
 
@@ -18,17 +18,17 @@ The project was completed as part of my academic coursework and is shared here f
 
 
 
-\## Technologies
+## Technologies
 
-\- C / C++
+- C / C++
 
-\- CMake (build configuration, if included)
+- CMake (build configuration, if included)
 
-\- Visual Studio / Windows development environment
+- Visual Studio / Windows development environment
 
 
 
-\## How to Build (example)
+## How to Build (example)
 
 If your project includes a `CMakeLists.txt`:
 
